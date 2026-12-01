@@ -22,6 +22,19 @@ link_icon.sizes = "192x192";
 link_icon.href = "/icons/dove32w2.ico";
 document.head.insertBefore(link_icon, document.head.firstChild);
 
+var img_home = document.createElement('img');
+img_home.src = '/icons/home.svg';
+img_home.alt = 'На главную'; // если не загрузится, показать текст
+img_home.width = 64;
+img_home.height = 64;
+
+var link_home = document.createElement('a');
+link_home.href = "/index.html";
+link_home.appendChild(img_home);
+link_home.className = 'home_button';
+
+document.body.appendChild(link_home);
+
 /// BODY
 
 // NAVIGATION
