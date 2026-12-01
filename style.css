@@ -60,7 +60,7 @@ ol {
                 text-align: center;
         }
 }
-home_button {
+a.home_button {
         position:absolute;
         bottom:20px;
         left:20px;
