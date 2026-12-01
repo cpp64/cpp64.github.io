@@ -61,7 +61,7 @@ ol {
         }
 }
 a.home_button {
-        position:absolute;
-        bottom:20px;
-        left:20px;
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
 }
