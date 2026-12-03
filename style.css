@@ -60,8 +60,13 @@ ol {
         .navigation.responsive a, .navigation a.T2 {
                 text-align: center;
         }
+        a.home_button2 {
+                position: fixed;
+                bottom: 0px;
+                left: 0px;
+        }
 }
-a.home_button {
+a.home_button1 {
         position: fixed;
         bottom: 20px;
         left: 20px;
