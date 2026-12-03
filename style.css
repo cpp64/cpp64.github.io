@@ -63,10 +63,7 @@ ol {
         a.home_button {
                 position: fixed;
                 bottom: 0px;
-                left: 50%;
-                transform: translateX(-50%);
-                width: fit-content;
-                right: auto;
+                left: 50px;
         }
 }
 a.home_button {
