@@ -7,9 +7,9 @@ ol {
         line-height: 1.5;
 }
 .main {
-        margin-left: 80px;
         text-align: center;
         padding-top: 10px;
+        padding-left: 80px;
 }
 .main_inner {
         max-width: 640px;
@@ -70,7 +70,7 @@ a.home_button {
                 transform: translateX(-50%);
         }
         .main {
-                margin-left: 0px;
-                margin-bottom: 80px;
+                padding-left: 0px;
+                padding-bottom: 80px;
         }
 }
