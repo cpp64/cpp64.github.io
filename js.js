@@ -32,7 +32,6 @@ var link_home = document.createElement('a');
 link_home.href = "/index.html";
 link_home.appendChild(img_home);
 link_home.className = 'home_button';
-link_home.onclick = home_button_switch;
 
 document.body.appendChild(link_home);
 
