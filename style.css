@@ -50,6 +50,11 @@ ol {
 .navigation a.T2 {
         display: none;
 }
+a.home_button {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+}
 @media screen and (max-width: 550px) {
         .navigation a.T1 {
                 display: none;
@@ -65,9 +70,4 @@ ol {
                 bottom: 0px;
                 left: 50px;
         }
-}
-a.home_button {
-        position: fixed;
-        bottom: 20px;
-        left: 20px;
 }
