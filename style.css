@@ -65,6 +65,9 @@ ol {
                 bottom: 0px;
                 left: 50%;
                 transform: translateX(-50%);
+                display: inline-block;
+                width: max-content;
+                text-align: center;
         }
 }
 a.home_button {
