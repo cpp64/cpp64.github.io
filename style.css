@@ -66,8 +66,7 @@ a.home_button {
                 text-align: center;
         }
         a.home_button {
-                position: fixed;
-                bottom: 0px;
-                left: 50px;
+                left: 50%;
+                transform: translateX(-50%);
         }
 }
