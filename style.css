@@ -69,4 +69,8 @@ a.home_button {
                 left: 50%;
                 transform: translateX(-50%);
         }
+        .main {
+                margin-left: 0px;
+                margin-bottom: 80px;
+        }
 }
