@@ -70,7 +70,7 @@ a.home_button {
                 left: 50%;
                 transform: translateX(-50%);
         }
-        .body {
+        body {
                 padding-left: 0px;
                 padding-bottom: 80px;
         }
