@@ -48,8 +48,8 @@ ol {
         padding-right: 10px;
         padding-left: 10px;
 }
-*/
-@media screen and (max-width: 550px) {/*
+
+@media screen and (max-width: 550px) {
         #navigation a.T1 {
                 display: none;
         }
