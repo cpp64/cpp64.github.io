@@ -2,7 +2,7 @@ html, body {background-color: #fffffd; margin: 0; padding: 0; height: 100%; over
 ol {
         line-height: 1.5;
 }
-.main {
+#main {
         height: calc(100vh - 80px); /* Takes all screen space except the bottom 80px */
         overflow-y: auto;           /* Scrolls only this div */
         box-sizing: border-box;
@@ -10,12 +10,12 @@ ol {
         
         text-align: center;
 }
-.main_inner {
+#main_inner {
         max-width: 640px;
         display: inline-block;
         text-align: left;
 }
-.main_inner a {
+#main_inner a {
         display: block;
         text-align: center;
         text-decoration: none;
@@ -26,10 +26,10 @@ ol {
         margin-bottom: 5px;
         border-radius: 10px;
 }
-.main_inner a:hover {
+#main_inner a:hover {
         background: #bbffff;
 }
-.navigation {
+#navigation {
         height: 80px;
         
         background-color: #1111CC;
@@ -47,16 +47,16 @@ ol {
 }
 */
 @media screen and (max-width: 550px) {
-        .navigation a.T1 {
+        #navigation a.T1 {
                 display: none;
         }
-        .navigation, .navigation.responsive, .navigation a.T2, .navigation.responsive a.T1 {
+        #navigation, .navigation.responsive, .navigation a.T2, .navigation.responsive a.T1 {
                 display: block;
         }
-        .navigation.responsive a, .navigation a.T2 {
+        #navigation.responsive a, .navigation a.T2 {
                 text-align: center;
         }
-        a.home_button {
+        #navigation.a home_button {
                 left: 50%;
                 transform: translateX(-50%);
         }
