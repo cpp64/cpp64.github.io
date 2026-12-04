@@ -37,8 +37,6 @@ ol {
 }
 #navigation {
         height: 80px;
-        
-        background-color: #1111CC;
         display: flex;
         align-items: strech;
         justify-content: center;
