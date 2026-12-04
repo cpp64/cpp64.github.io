@@ -1,15 +1,13 @@
-body {
-        background-color: #fffffd;
-        margin: 0;
-        padding-left: 80px;
-        padding-top: 0;
-        padding-right: 0;
-        padding-bottom: 0px;
-}
+html, body {background-color: #fffffd; margin: 0; padding: 0; height: 100%; overflow: hidden; /* Locks the outer screen */}
 ol {
         line-height: 1.5;
 }
 .main {
+        height: calc(100vh - 80px); /* Takes all screen space except the bottom 80px */
+        overflow-y: auto;           /* Scrolls only this div */
+        box-sizing: border-box;
+        padding: 20px;
+        
         text-align: center;
 }
 .main_inner {
@@ -32,11 +30,14 @@ ol {
         background: #bbffff;
 }
 .navigation {
+        height: 80px;
+        
         background-color: #1111CC;
         display: flex;
         align-items: strech;
         justify-content: center;
 }
+/*
 .navigation a {
         color: #ffffff;
         text-decoration: none;
@@ -44,18 +45,7 @@ ol {
         padding-right: 10px;
         padding-left: 10px;
 }
-.navigation a:hover {
-        background-color: #FFFFFF;
-        color: #1111CC;
-}
-.navigation a.T2 {
-        display: none;
-}
-a.home_button {
-        position: fixed;
-        bottom: 20px;
-        left: 20px;
-}
+*/
 @media screen and (max-width: 550px) {
         .navigation a.T1 {
                 display: none;
@@ -69,9 +59,5 @@ a.home_button {
         a.home_button {
                 left: 50%;
                 transform: translateX(-50%);
-        }
-        body {
-                padding-left: 0px;
-                padding-bottom: 80px;
         }
 }
