@@ -4,16 +4,15 @@ body {
         padding: 0;
         height: 100%;
         overflow: hidden;
+        display: flex;
+        flex-direction: column;
 }
 ol {
         line-height: 1.5;
 }
 #main {
-        /*height: calc(100vh - 80px);
         overflow-y: auto;
-        box-sizing: border-box;*/
         padding: 20px;
-        
         text-align: center;
 }
 #main_inner {
