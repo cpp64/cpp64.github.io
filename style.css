@@ -1,11 +1,17 @@
-html, body {background-color: #fffffd; margin: 0; padding: 0; height: 100%; overflow: hidden; /* Locks the outer screen */}
+body {
+        background-color: #fffffd;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+}
 ol {
         line-height: 1.5;
 }
 #main {
-        height: calc(100vh - 80px); /* Takes all screen space except the bottom 80px */
-        overflow-y: auto;           /* Scrolls only this div */
-        box-sizing: border-box;
+        /*height: calc(100vh - 80px);
+        overflow-y: auto;
+        box-sizing: border-box;*/
         padding: 20px;
         
         text-align: center;
@@ -46,7 +52,7 @@ ol {
         padding-left: 10px;
 }
 */
-@media screen and (max-width: 550px) {
+@media screen and (max-width: 550px) {/*
         #navigation a.T1 {
                 display: none;
         }
@@ -59,5 +65,5 @@ ol {
         #navigation.a home_button {
                 left: 50%;
                 transform: translateX(-50%);
-        }
+        }*/
 }
