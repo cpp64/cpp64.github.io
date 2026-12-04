@@ -45,3 +45,5 @@ div_navigation.className  = "navigation";
 div_navigation.appendChild(link_home);
 
 document.body.appendChild(div_navigation);
+
+document.getElementById('main').after(div_navigation);
