@@ -42,6 +42,6 @@ var div_navigation = document.createElement('div');
 div_navigation.id = "navigation";
 div_navigation.className  = "navigation";
 
-div_navigation.body.appendChild(link_home);
+div_navigation.appendChild(link_home);
 
 document.body.appendChild(div_navigation);
