@@ -26,10 +26,6 @@ document.head.insertBefore(link_icon, document.head.firstChild);
 
 // NAVIGATION
 
-var div_navigation = document.createElement('div');
-div_navigation.id = "navigation";
-div_navigation.className  = "navigation";
-
 var img_home = document.createElement('img');
 img_home.src = '/icons/home.svg';
 img_home.alt = 'На главную'; // если не загрузится, показать текст
@@ -38,8 +34,13 @@ img_home.height = 64;
 
 var link_home = document.createElement('a');
 link_home.href = "/index.html";
-link_home.appendChild(img_home);
 link_home.className = 'home_button';
+
+link_home.appendChild(img_home);
+
+var div_navigation = document.createElement('div');
+div_navigation.id = "navigation";
+div_navigation.className  = "navigation";
 
 div_navigation.body.appendChild(link_home);
 
