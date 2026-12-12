@@ -7,6 +7,10 @@ body {
         display: flex;
         flex-direction: column;
 }
+#img_home {
+        width: 64;
+        height: 64;
+}
 ol {
         line-height: 1.5;
 }
